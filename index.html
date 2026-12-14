@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<script>
+/* اللغة والثيم قبل أول رسم — عشان الصفحة ما ترمشش */
+(function () {
+  var d = document.documentElement;
+  d.classList.add('js');
+  var t = null, l = 'ar';
+  try {
+    t = localStorage.getItem('sanaa-theme');
+    l = localStorage.getItem('sanaa-lang') || 'ar';
+  } catch (e) {}
+  if (t === 'dark' || t === 'light') { d.setAttribute('data-theme', t); }
+  if (l !== 'ar' && l !== 'en') { l = 'ar'; }
+  d.setAttribute('data-lang', l);
+  d.setAttribute('lang', l);
+  d.setAttribute('dir', l === 'ar' ? 'rtl' : 'ltr');
+})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سناء عبد السلام عبد الله — معلقة صوتية وكاتبة محتوى ومقدمة برامج</title>
+<meta name="description" content="بورتفوليو سناء عبد السلام عبد الله (مي عبد السلام): تعليق صوتي بالفصحى والعامية المصرية، كتابة محتوى وسيناريو، تقديم برامج، ومؤسسة فرقة «مساحة للحكي».">
+<meta name="theme-color" content="#0e6b58">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="سناء عبد السلام عبد الله — معلقة صوتية وكاتبة محتوى ومقدمة برامج">
+<meta property="og:description" content="بورتفوليو سناء عبد السلام عبد الله (مي عبد السلام): تعليق صوتي بالفصحى والعامية المصرية، كتابة محتوى وسيناريو، تقديم برامج، ومؤسسة فرقة «مساحة للحكي».">
+<meta property="og:image" content="assets/portrait.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e6b58'/%3E%3Crect x='24' y='24' width='16' height='16' transform='rotate(45 32 32)' fill='%23e2725b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap topbar__inner">
+    <span class="brand"><span class="dia dia--sm" aria-hidden="true"></span><span class="brand__ar">سناء عبد&nbsp;السلام</span><span class="brand__en">Sanaa AbdelSalam</span></span>
+    <div class="tools">
+      <button class="tool" type="button" id="langBtn" aria-label="Switch to English">
+        <svg class="ico" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.4 9h17.2M3.4 15h17.2M12 3c2.6 2.4 4 5.6 4 9s-1.4 6.6-4 9c-2.6-2.4-4-5.6-4-9s1.4-6.6 4-9Z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="tool__txt" id="langBtnTxt">English</span>
+      </button>
+      <button class="tool" type="button" id="themeBtn" aria-label="الوضع الليلي">
+        <svg class="ico ico--sun" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><svg class="ico ico--moon" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4 8.4 8.4 0 1 0 20 14.2Z" fill="currentColor"/></svg><span class="tool__txt" id="themeBtnTxt">الوضع الليلي</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="lang lang--ar" lang="ar" dir="rtl">
+
+<header class="hero">
+  <div class="wrap hero__inner">
+    <div class="hero__text">
+      <p class="eyebrow">بورتفوليو</p>
+      <h1>سناء عبد&nbsp;السلام عبد&nbsp;الله</h1>
+      <p class="aka">تُعرف بـ <strong>مي عبد&nbsp;السلام</strong></p>
+      <ul class="roles">
+        <li>معلقة صوتية</li>
+        <li>كاتبة محتوى سوشيال ميديا</li>
+        <li>مقدمة برامج</li>
+        <li>حكّاءة</li>
+        <li>مؤسسة فرقة «مساحة للحكي»</li>
+      </ul>
+      <div class="hero__actions">
+        <a class="btn btn--solid" href="assets/Sanaa-AbdelSalam-Portfolio.pdf" download>تحميل السيرة (PDF)</a>
+        <a class="btn btn--ghost" href="mailto:maiabdelsalamads5@gmail.com">تواصل معي</a>
+      </div>
+    </div>
+    <div class="hero__photo">
+      <img src="assets/portrait.jpg" width="560" height="560" alt="سناء عبد السلام عبد الله — صورة شخصية" decoding="async">
+    </div>
+  </div>
+</header>
+
+<div class="contactbar">
+  <div class="wrap contactbar__inner">
+    <a class="contactbar__item" href="tel:+201012986769">
+      <span class="contactbar__label">هاتف</span>
+      <span class="contactbar__value" dir="ltr">0101 298 6769</span>
+    </a>
+    <a class="contactbar__item" href="mailto:maiabdelsalamads5@gmail.com">
+      <span class="contactbar__label">بريد</span>
+      <span class="contactbar__value" dir="ltr">maiabdelsalamads5@gmail.com</span>
+    </a>
+    <div class="contactbar__item">
+      <span class="contactbar__label">عنوان</span>
+      <span class="contactbar__value">مصر الجديدة — القاهرة</span>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>نبذة</h2></div>
+      <p class="lead">
+        معلقة صوتية وكاتبة محتوى ومقدمة برامج، بخمس سنوات في التعليق الصوتي وخمس سنوات في الكتابة.
+        بدأت بكتابة محتوى السوشيال ميديا، ثم كتبت نصوص عروض الحكي ونسّقت العروض والتدريب، وتقدم اليوم عروض وورش الحكي.
+        تقدم محتوى صوتيًا ومرئيًا بالفصحى والعامية المصرية: قصص قصيرة، نشرات إخبارية، تقارير، وشعر،
+        وتكتب القصص والسيناريو والمحتوى لعدد من المشاريع.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="video">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>فيديو</h2></div>
+      <div class="media">
+        <article class="media__slot reveal">
+          <div class="media__frame">
+            <!-- ▼ فيديو محلي (mp4) ▼
+                 الملف: assets/video/showreel.mp4
+                 صورة الغلاف: assets/video/poster.jpg
+                 امسح <div class="media__empty">...</div> اللي تحت، وشيل التعليق عن سطور <video> دي:
+                 (نفس المكان موجود في النسخة الإنجليزية تحت — ضيف الملف مرة واحدة وفعّل السطور في النسختين)
+                 <video controls preload="metadata" poster="assets/video/poster.jpg">
+                   <source src="assets/video/showreel.mp4" type="video/mp4">
+                 </video>
+            -->
+            <div class="media__empty">
+              <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+              <span class="media__hint">فيديو mp4</span>
+            </div>
+          </div>
+          <p class="media__caption">فيديو تعريفي — ملف mp4 مرفوع مع الموقع</p>
+        </article>
+        <article class="media__slot reveal">
+          <div class="media__frame">
+            <!-- ▼ فيديو من يوتيوب أو فيميو ▼
+                 يوتيوب: بدّل VIDEO_ID هنا: https://www.youtube.com/embed/VIDEO_ID
+                 فيميو: https://player.vimeo.com/video/VIDEO_ID
+                 امسح <div class="media__empty">...</div> اللي تحت، وحط مكانه سطر الـiframe ده:
+                 (نفس المكان موجود في النسخة الإنجليزية تحت)
+                 <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="فيديو تعريفي" loading="lazy"
+                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            -->
+            <div class="media__empty">
+              <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+              <span class="media__hint">يوتيوب أو فيميو</span>
+            </div>
+          </div>
+          <p class="media__caption">مقطع من عرض أو لقاء — رابط يوتيوب أو فيميو</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="troupe">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>فرقة «مساحة للحكي»</h2></div>
+
+      <div class="stats">
+        <div class="stat reveal"><span class="stat__num" dir="ltr" data-count="30" data-suffix="+">30+</span><span class="stat__label">عرض حكي قدّمته الفرقة</span></div>
+        <div class="stat reveal"><span class="stat__num" dir="ltr" data-count="100" data-suffix="+">100+</span><span class="stat__label">متدرب في ورش الكتابة والحكي</span></div>
+        <div class="stat reveal"><span class="stat__num" dir="ltr" data-count="2022" data-from="2000">2022</span><span class="stat__label">بداية النشاط الفني</span></div>
+      </div>
+
+      <article class="feature reveal">
+        <header class="feature__head">
+          <h3>مؤسسة الفرقة وحكّاءة عروضها</h3>
+          <span class="pill">تأسست فبراير 2022</span>
+        </header>
+        <p class="feature__lead">قدّمت الفرقة أكثر من 30 عرض حكي على مسارح ومنارات ثقافية مختلفة، منها:</p>
+        <ul class="chips">
+          <li>ساقية الصاوي</li>
+          <li>جزويت القاهرة</li>
+          <li>بيت السناري</li>
+          <li>مسرح الهناجر</li>
+          <li>مركز الربع الثقافي</li>
+          <li>بيت المعمار المصري</li>
+          <li>قبة الغوري</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>الخبرة العملية</h2></div>
+
+      <div class="cols">
+        <article class="card reveal">
+          <header class="card__head">
+            <h3>التعليق الصوتي</h3>
+            <span class="pill">5 سنوات</span>
+          </header>
+          <ul class="bullets">
+            <li>تعليق صوتي احترافي بالفصحى والعامية المصرية: قصص قصيرة، نشرات إخبارية، وتقارير</li>
+            <li>إلقاء الشعر بأداء معبّر ونطق سليم</li>
+            <li>تسليم مواد صوتية جاهزة للنشر على القنوات والإعلانات</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <header class="card__head">
+            <h3>الكتابة ومحتوى السوشيال ميديا</h3>
+            <span class="pill">5 سنوات</span>
+          </header>
+          <ul class="bullets">
+            <li>كتابة القصص القصيرة بالفصحى والعامية، والشعر الحر بالعامية العصرية</li>
+            <li>كتابة السيناريو والنصوص</li>
+            <li>كتابة محتوى السوشيال ميديا لعدد من المشاريع</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="presenting reveal">
+        <div class="presenting__body">
+          <h3>تقديم البرامج</h3>
+          <p>تقديم برامج وإعداد مواد صوتية ومرئية، مع أداء أمام الكاميرا والمايك.</p>
+        </div>
+        <span class="pill pill--coral">حتى 2026</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="path">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>المسار المهني</h2></div>
+      <ol class="rows reveal">
+        <li class="row"><span class="row__year">2021</span><span class="row__title">كاتبة محتوى سوشيال ميديا</span></li>
+        <li class="row"><span class="row__year">2022</span><span class="row__title">كاتبة محتوى سوشيال ميديا</span></li>
+        <li class="row"><span class="row__year">2022</span><span class="row__title">تأسيس فرقة «مساحة للحكي»</span></li>
+        <li class="row"><span class="row__year">2023</span><span class="row__title">كاتبة نصوص عروض حكي</span></li>
+        <li class="row"><span class="row__year">2024</span><span class="row__title">منسقة عروض الحكي والتدريب للعرض</span></li>
+        <li class="row"><span class="row__year">2025</span><span class="row__title">كاتبة محتوى سوشيال ميديا</span></li>
+        <li class="row"><span class="row__year">2025</span><span class="row__title">صانعة محتوى بودكاست «حبل غسيل» — سات 7، مع ماجي</span></li>
+        <li class="row"><span class="row__year">2026</span><span class="row__title">تقديم عروض وورش حكي</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="workshops">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>ورش الكتابة والحكي</h2></div>
+      <div class="cols">
+        <article class="card reveal">
+          <header class="card__head">
+            <h3>التدريب والورش</h3>
+            <span class="pill">2022 — حتى الآن</span>
+          </header>
+          <p class="card__lead">تدريب أكثر من 100 متدرب في مجالات الكتابة وفن الحكي.</p>
+          <p class="card__sub">من الورش: ورشة الحكي بمسرح الطليعة (2022).</p>
+        </article>
+        <article class="card reveal">
+          <header class="card__head">
+            <h3>أهداف الورش</h3>
+          </header>
+          <ul class="bullets">
+            <li>التعبير عن الذات والتخفف من الأعباء النفسية والإنسانية</li>
+            <li>اكتشاف المواهب الفنية الشابة وضخ دماء جديدة في فن الحكي</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="festivals">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>المهرجانات والملتقيات</h2></div>
+      <ul class="rows rows--plain reveal">
+        <li class="row row--dash"><span class="row__body"><span class="row__title">منسق منصة الحكواتي</span><span class="row__place">مهرجان القاهرة الدولي للمونودراما 2024</span></span></li>
+        <li class="row row--dash"><span class="row__body"><span class="row__title">فريق عمل منصة الحكواتي</span><span class="row__place">مهرجان القاهرة الدولي للمونودراما 2025</span></span></li>
+        <li class="row row--dash"><span class="row__body"><span class="row__title">مشاركة في ملتقى القاهرة الدولي للحكي</span><span class="row__place">الدورة الأولى — دورة حسن الجريتلي</span></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="events">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>المشاركات والفعاليات</h2></div>
+      <ul class="rows rows--plain reveal">
+        <li class="row row--dash"><span class="row__body"><span class="row__title">احتفالية سيرة القاهرة</span><span class="row__place">2023</span></span></li>
+        <li class="row row--dash"><span class="row__body"><span class="row__title">احتفالية نقابة المهندسين</span></span></li>
+        <li class="row row--dash"><span class="row__body"><span class="row__title">احتفالية مبادرة سلمية</span></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="lectures">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>محاضرات وندوات</h2></div>
+      <ul class="rows rows--plain reveal">
+        <li class="row row--dash"><span class="row__body"><span class="row__title">محاضرة عن فن الحكي</span><span class="row__place">قمة القادة الشباب للفنون في الصحة — الأكاديمية العربية للعلوم والتكنولوجيا والنقل البحري</span></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>العروض والإعلانات</h2></div>
+      <div class="cols cols--3">
+        <article class="card card--tight">
+          <h3 class="card__title">أداء وتعليق صوتي</h3>
+          <ul class="bullets bullets--sm">
+            <li>أداء صوتي لأدعية دينية على SoundCloud</li>
+            <li>تعليق صوتي لقنوات على يوتيوب</li>
+            <li>إلقاء شعر على منصة رواة</li>
+          </ul>
+        </article>
+        <article class="card card--tight">
+          <h3 class="card__title">عروض حكي</h3>
+          <ul class="bullets bullets--sm">
+            <li>عرض حكي في مركز الهالة الثقافي</li>
+            <li>عرض حكي في مركز جسور الثقافي</li>
+            <li>عرض حكي على مسرح الجيزويت</li>
+          </ul>
+        </article>
+        <article class="card card--tight">
+          <h3 class="card__title">إعلانات</h3>
+          <ul class="bullets bullets--sm">
+            <li>إعلان صوتي تليفزيوني لمنتجات شركة بوبانا لمستحضرات التجميل</li>
+            <li>إعلانات صوتية داخلية لعدد من المولات والأسواق التجارية</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>معرض الصور</h2></div>
+      <div class="gallery">
+        <figure class="shot reveal">
+          <div class="shot__frame">
+            <!-- صورة 1: حط الملف في assets/gallery/01.jpg (مقاس 4:3، عرض 1200px)
+                 وبعدين شيل التعليق عن سطر <img> اللي تحت وامسح <div class="shot__empty">. -->
+            <!-- <img src="assets/gallery/01.jpg" alt="من عرض حكي — ساقية الصاوي" loading="lazy"> -->
+            <div class="shot__empty"><svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path d="M9 3 7.2 5H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3H9Zm3 5.5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" fill="currentColor"/></svg></div>
+          </div>
+          <figcaption class="shot__caption">من عرض حكي — ساقية الصاوي</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="shot__frame">
+            <!-- صورة 2: حط الملف في assets/gallery/02.jpg (مقاس 4:3، عرض 1200px)
+                 وبعدين شيل التعليق عن سطر <img> اللي تحت وامسح <div class="shot__empty">. -->
+            <!-- <img src="assets/gallery/02.jpg" alt="من ورشة كتابة وحكي" loading="lazy"> -->
+            <div class="shot__empty"><svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path d="M9 3 7.2 5H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3H9Zm3 5.5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" fill="currentColor"/></svg></div>
+          </div>
+          <figcaption class="shot__caption">من ورشة كتابة وحكي</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="shot__frame">
+            <!-- صورة 3: حط الملف في assets/gallery/03.jpg (مقاس 4:3، عرض 1200px)
+                 وبعدين شيل التعليق عن سطر <img> اللي تحت وامسح <div class="shot__empty">. -->
+            <!-- <img src="assets/gallery/03.jpg" alt="من مهرجان القاهرة الدولي للمونودراما" loading="lazy"> -->
+            <div class="shot__empty"><svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path d="M9 3 7.2 5H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3H9Zm3 5.5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" fill="currentColor"/></svg></div>
+          </div>
+          <figcaption class="shot__caption">من مهرجان القاهرة الدولي للمونودراما</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>المهارات</h2></div>
+      <div class="cols cols--2">
+        <ul class="bullets bullets--loose">
+          <li>إلقاء وتعليق صوتي بالفصحى والعامية المصرية</li>
+          <li>كتابة محتوى السوشيال ميديا والسيناريو والنصوص</li>
+          <li>تقديم البرامج أمام الكاميرا والمايك</li>
+          <li>تأسيس وإدارة فرقة عروض حكي وتدريب المتدربين</li>
+        </ul>
+        <ul class="bullets bullets--loose">
+          <li>إجادة تامة للعربية وإنجليزية جيدة، كتابة ونطقًا</li>
+          <li>إجادة Office والإنترنت</li>
+          <li>التواصل والعمل الجماعي والعمل تحت ضغط</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="courses">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>الكورسات والدورات التدريبية</h2></div>
+      <ol class="rows rows--detail reveal">
+        <li class="row">
+          <span class="row__year">2015</span>
+          <span class="row__body"><span class="row__title">كورس التقديم والإعداد الإذاعي</span><span class="row__place">راديو مصر</span></span>
+        </li>
+        <li class="row">
+          <span class="row__year">2016</span>
+          <span class="row__body"><span class="row__title">كورس التعليق الصوتي بأنواعه</span><span class="row__place">O2 Media — بإشراف الأستاذ حسن سليمان (إذاعة القرآن الكريم)</span></span>
+        </li>
+        <li class="row">
+          <span class="row__year">2018</span>
+          <span class="row__body"><span class="row__title">كورس التعليق الصوتي والتمثيل الإذاعي باللغة العربية الفصحى</span><span class="row__place">منصة رواة</span></span>
+        </li>
+        <li class="row">
+          <span class="row__year">2019</span>
+          <span class="row__body"><span class="row__title">ورشة ونس للكتابة الإبداعية</span></span>
+        </li>
+        <li class="row">
+          <span class="row__year">2020</span>
+          <span class="row__body"><span class="row__title">ورشة «بالحكي نكسر الحواجز»</span><span class="row__place">مركز جسور الثقافي</span></span>
+        </li>
+        <li class="row">
+          <span class="row__year row__year--none">—</span>
+          <span class="row__body"><span class="row__title">تدريب المواطنة الفعالة</span><span class="row__place">فنانون فاعلون والمركز الثقافي البريطاني المصري</span></span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="honors">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>التكريمات</h2></div>
+      <article class="card reveal">
+        <p class="card__lead">حصلت على شهادات تقدير من عدد من المراكز الثقافية والجهات الرسمية:</p>
+        <ul class="bullets">
+          <li>تقديرًا للجهود في نشر فن الحكي</li>
+          <li>عن دورها في إثراء الفنون الشعبية وفن الحكي</li>
+          <li>لمساهمتها في تدريب ودعم المواهب الشابة</li>
+        </ul>
+        <p class="card__sub">وشهادات مشاركة وتقدير من المهرجانات والفعاليات الفنية والثقافية داخل مصر.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="vision">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>الرؤية الفنية</h2></div>
+      <article class="card reveal">
+        <ul class="bullets bullets--loose">
+          <li>العمل المستمر على ترسيخ فن الحكي كفن شعبي مستقل</li>
+          <li>الإيمان بفن الحكي كفن مستقل يحق لكل إنسان ممارسته</li>
+          <li>توظيف فن الحكي كأداة للتعبير الإنساني والشفاء النفسي</li>
+          <li>المساهمة في إثراء المشهد الثقافي عبر دعم المواهب الشابة وتوسيع دائرة جمهور الحكي</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="education">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>الخلفية العلمية</h2></div>
+      <div class="facts">
+        <div class="fact reveal"><span class="fact__label">المؤهل</span><span class="fact__value">بكالوريوس العلوم الزراعية</span></div>
+        <div class="fact reveal"><span class="fact__label">الكلية</span><span class="fact__value">الزراعة — جامعة عين شمس</span></div>
+        <div class="fact reveal"><span class="fact__label">سنة التخرج</span><span class="fact__value">مايو 2006</span></div>
+        <div class="fact reveal"><span class="fact__label">التقدير</span><span class="fact__value">جيد</span></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <h2>التواصل</h2>
+    <p class="footer__note">متاحة للتعليق الصوتي، وكتابة المحتوى، وتقديم البرامج وعروض الحكي.</p>
+    <div class="footer__links">
+      <a href="tel:+201012986769" dir="ltr">0101 298 6769</a>
+      <span class="footer__sep" aria-hidden="true"></span>
+      <a href="mailto:maiabdelsalamads5@gmail.com" dir="ltr">maiabdelsalamads5@gmail.com</a>
+    </div>
+    <p class="footer__addr">مصر الجديدة — القاهرة</p>
+    <a class="btn btn--onGreen btn--sm" href="assets/Sanaa-AbdelSalam-Portfolio.pdf" download>تحميل السيرة (PDF)</a>
+  </div>
+  <div class="wrap footer__base">
+    <span>سناء عبد السلام عبد الله — بورتفوليو</span>
+  </div>
+</footer>
+</div>
+
+<div class="lang lang--en" lang="en" dir="ltr">
+
+<header class="hero">
+  <div class="wrap hero__inner">
+    <div class="hero__text">
+      <p class="eyebrow">Portfolio</p>
+      <h1>Sanaa AbdelSalam Abdullah</h1>
+      <p class="aka">Known as <strong>Mai AbdelSalam</strong></p>
+      <ul class="roles">
+        <li>Voice-over artist</li>
+        <li>Social media content writer</li>
+        <li>Presenter</li>
+        <li>Storyteller</li>
+        <li>Founder of the Masaha Lel Hekayat troupe</li>
+      </ul>
+      <div class="hero__actions">
+        <a class="btn btn--solid" href="assets/Sanaa-AbdelSalam-Portfolio.pdf" download>Download CV (PDF)</a>
+        <a class="btn btn--ghost" href="mailto:maiabdelsalamads5@gmail.com">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero__photo">
+      <img src="assets/portrait.jpg" width="560" height="560" alt="Sanaa AbdelSalam Abdullah — portrait" decoding="async">
+    </div>
+  </div>
+</header>
+
+<div class="contactbar">
+  <div class="wrap contactbar__inner">
+    <a class="contactbar__item" href="tel:+201012986769">
+      <span class="contactbar__label">Phone</span>
+      <span class="contactbar__value" dir="ltr">0101 298 6769</span>
+    </a>
+    <a class="contactbar__item" href="mailto:maiabdelsalamads5@gmail.com">
+      <span class="contactbar__label">Email</span>
+      <span class="contactbar__value" dir="ltr">maiabdelsalamads5@gmail.com</span>
+    </a>
+    <div class="contactbar__item">
+      <span class="contactbar__label">Based in</span>
+      <span class="contactbar__value">Heliopolis — Cairo</span>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>About</h2></div>
+      <p class="lead">
+        Voice-over artist, content writer and presenter, with five years in voice-over and five years in writing.
+        She started out writing social media content, then wrote scripts for storytelling performances and coordinated
+        both the shows and the training, and today she performs storytelling shows and runs storytelling workshops.
+        She records audio and on-camera work in Modern Standard Arabic and Egyptian Arabic — short stories, news bulletins,
+        reports and poetry — and writes stories, screenplays and content for a range of projects.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="video">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>Video</h2></div>
+      <div class="media">
+        <article class="media__slot reveal">
+          <div class="media__frame">
+            <!-- ▼ LOCAL MP4 VIDEO ▼
+                 File: assets/video/showreel.mp4
+                 Poster image: assets/video/poster.jpg
+                 Delete the <div class="media__empty">...</div> below, then uncomment these <video> lines:
+                 (the same slot exists in the Arabic version above — add the file once, uncomment in both)
+                 <video controls preload="metadata" poster="assets/video/poster.jpg">
+                   <source src="assets/video/showreel.mp4" type="video/mp4">
+                 </video>
+            -->
+            <div class="media__empty">
+              <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+              <span class="media__hint">MP4 video</span>
+            </div>
+          </div>
+          <p class="media__caption">Showreel — an MP4 file hosted with the site</p>
+        </article>
+        <article class="media__slot reveal">
+          <div class="media__frame">
+            <!-- ▼ YOUTUBE OR VIMEO ▼
+                 YouTube: replace VIDEO_ID in https://www.youtube.com/embed/VIDEO_ID
+                 Vimeo: https://player.vimeo.com/video/VIDEO_ID
+                 Delete the <div class="media__empty">...</div> below and put this iframe there instead:
+                 (the same slot exists in the Arabic version above)
+                 <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Showreel" loading="lazy"
+                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            -->
+            <div class="media__empty">
+              <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+              <span class="media__hint">YouTube or Vimeo</span>
+            </div>
+          </div>
+          <p class="media__caption">A clip from a performance or an interview — YouTube or Vimeo link</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="troupe">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>Masaha Lel Hekayat — A Space for Storytelling</h2></div>
+
+      <div class="stats">
+        <div class="stat reveal"><span class="stat__num" dir="ltr" data-count="30" data-suffix="+">30+</span><span class="stat__label">storytelling performances by the troupe</span></div>
+        <div class="stat reveal"><span class="stat__num" dir="ltr" data-count="100" data-suffix="+">100+</span><span class="stat__label">trainees in writing and storytelling workshops</span></div>
+        <div class="stat reveal"><span class="stat__num" dir="ltr" data-count="2022" data-from="2000">2022</span><span class="stat__label">start of her artistic work</span></div>
+      </div>
+
+      <article class="feature reveal">
+        <header class="feature__head">
+          <h3>Founder of the troupe and its storyteller</h3>
+          <span class="pill">Founded February 2022</span>
+        </header>
+        <p class="feature__lead">The troupe has given more than 30 storytelling performances across theatres and cultural venues, including:</p>
+        <ul class="chips">
+          <li>El Sawy Culturewheel</li>
+          <li>Jesuit Cairo</li>
+          <li>Bayt Al-Sennari</li>
+          <li>El Hanager Theatre</li>
+          <li>El Rabaa Cultural Centre</li>
+          <li>Egyptian Architecture House</li>
+          <li>Qubbat Al-Ghoury</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>Professional Experience</h2></div>
+
+      <div class="cols">
+        <article class="card reveal">
+          <header class="card__head">
+            <h3>Voice-over</h3>
+            <span class="pill">5 years</span>
+          </header>
+          <ul class="bullets">
+            <li>Professional voice-over in Modern Standard Arabic and Egyptian Arabic: short stories, news bulletins and reports</li>
+            <li>Poetry recitation with expressive delivery and precise diction</li>
+            <li>Audio delivered ready for broadcast on channels and commercials</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <header class="card__head">
+            <h3>Writing & Social Media Content</h3>
+            <span class="pill">5 years</span>
+          </header>
+          <ul class="bullets">
+            <li>Short stories in Modern Standard and Egyptian Arabic, and free verse in contemporary Egyptian dialect</li>
+            <li>Screenplays and scripts</li>
+            <li>Social media content for a range of projects</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="presenting reveal">
+        <div class="presenting__body">
+          <h3>Presenting</h3>
+          <p>Presenting programmes and preparing audio and video material, with on-camera and on-mic performance.</p>
+        </div>
+        <span class="pill pill--coral">To 2026</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="path">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>Career Path</h2></div>
+      <ol class="rows reveal">
+        <li class="row"><span class="row__year">2021</span><span class="row__title">Social media content writer</span></li>
+        <li class="row"><span class="row__year">2022</span><span class="row__title">Social media content writer</span></li>
+        <li class="row"><span class="row__year">2022</span><span class="row__title">Founded the Masaha Lel Hekayat troupe</span></li>
+        <li class="row"><span class="row__year">2023</span><span class="row__title">Scriptwriter for storytelling performances</span></li>
+        <li class="row"><span class="row__year">2024</span><span class="row__title">Coordinator of storytelling performances and performance training</span></li>
+        <li class="row"><span class="row__year">2025</span><span class="row__title">Social media content writer</span></li>
+        <li class="row"><span class="row__year">2025</span><span class="row__title">Content creator for the podcast “Habl Ghasil” — Sat 7, with Magy</span></li>
+        <li class="row"><span class="row__year">2026</span><span class="row__title">Performing storytelling shows and workshops</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="workshops">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>Writing & Storytelling Workshops</h2></div>
+      <div class="cols">
+        <article class="card reveal">
+          <header class="card__head">
+            <h3>Training & Workshops</h3>
+            <span class="pill">2022 — present</span>
+          </header>
+          <p class="card__lead">More than 100 participants trained in writing and the art of storytelling.</p>
+          <p class="card__sub">Workshops include the storytelling workshop at El Taleea Theatre (2022).</p>
+        </article>
+        <article class="card reveal">
+          <header class="card__head">
+            <h3>What the workshops set out to do</h3>
+          </header>
+          <ul class="bullets">
+            <li>Self-expression, and relief from psychological and human burdens</li>
+            <li>Discovering young artistic talent and bringing new energy into storytelling</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="festivals">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>Festivals & Forums</h2></div>
+      <ul class="rows rows--plain reveal">
+        <li class="row row--dash"><span class="row__body"><span class="row__title">Coordinator of the Hakawati platform</span><span class="row__place">Cairo International Monodrama Festival 2024</span></span></li>
+        <li class="row row--dash"><span class="row__body"><span class="row__title">Hakawati platform team member</span><span class="row__place">Cairo International Monodrama Festival 2025</span></span></li>
+        <li class="row row--dash"><span class="row__body"><span class="row__title">Participant in the Cairo International Storytelling Forum</span><span class="row__place">First edition — the Hassan El Geretly edition</span></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="events">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>Participations & Events</h2></div>
+      <ul class="rows rows--plain reveal">
+        <li class="row row--dash"><span class="row__body"><span class="row__title">Siret Cairo celebration</span><span class="row__place">2023</span></span></li>
+        <li class="row row--dash"><span class="row__body"><span class="row__title">Egyptian Syndicate of Engineers celebration</span></span></li>
+        <li class="row row--dash"><span class="row__body"><span class="row__title">Salmiya initiative celebration</span></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="lectures">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>Lectures & Talks</h2></div>
+      <ul class="rows rows--plain reveal">
+        <li class="row row--dash"><span class="row__body"><span class="row__title">A lecture on the art of storytelling</span><span class="row__place">Young Leaders Summit for Arts in Health — Arab Academy for Science, Technology and Maritime Transport</span></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>Performances & Commercials</h2></div>
+      <div class="cols cols--3">
+        <article class="card card--tight">
+          <h3 class="card__title">Performance & Voice-over</h3>
+          <ul class="bullets bullets--sm">
+            <li>Voice performance of religious supplications on SoundCloud</li>
+            <li>Voice-over for YouTube channels</li>
+            <li>Poetry recitation on the Rawa platform</li>
+          </ul>
+        </article>
+        <article class="card card--tight">
+          <h3 class="card__title">Storytelling Performances</h3>
+          <ul class="bullets bullets--sm">
+            <li>Storytelling performance at El Hala Cultural Centre</li>
+            <li>Storytelling performance at Gesr Cultural Centre</li>
+            <li>Storytelling performance at the Jesuit Theatre</li>
+          </ul>
+        </article>
+        <article class="card card--tight">
+          <h3 class="card__title">Commercials</h3>
+          <ul class="bullets bullets--sm">
+            <li>TV voice-over commercial for Bobana cosmetics</li>
+            <li>In-store voice-over commercials for a number of malls and shopping centres</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>Photo Gallery</h2></div>
+      <div class="gallery">
+        <figure class="shot reveal">
+          <div class="shot__frame">
+            <!-- PHOTO 1: put the file at assets/gallery/01.jpg (4:3, 1200px wide)
+                 then uncomment the <img> line below and delete <div class="shot__empty">. -->
+            <!-- <img src="assets/gallery/01.jpg" alt="From a storytelling performance — El Sawy Culturewheel" loading="lazy"> -->
+            <div class="shot__empty"><svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path d="M9 3 7.2 5H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3H9Zm3 5.5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" fill="currentColor"/></svg></div>
+          </div>
+          <figcaption class="shot__caption">From a storytelling performance — El Sawy Culturewheel</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="shot__frame">
+            <!-- PHOTO 2: put the file at assets/gallery/02.jpg (4:3, 1200px wide)
+                 then uncomment the <img> line below and delete <div class="shot__empty">. -->
+            <!-- <img src="assets/gallery/02.jpg" alt="From a writing and storytelling workshop" loading="lazy"> -->
+            <div class="shot__empty"><svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path d="M9 3 7.2 5H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3H9Zm3 5.5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" fill="currentColor"/></svg></div>
+          </div>
+          <figcaption class="shot__caption">From a writing and storytelling workshop</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="shot__frame">
+            <!-- PHOTO 3: put the file at assets/gallery/03.jpg (4:3, 1200px wide)
+                 then uncomment the <img> line below and delete <div class="shot__empty">. -->
+            <!-- <img src="assets/gallery/03.jpg" alt="From the Cairo International Monodrama Festival" loading="lazy"> -->
+            <div class="shot__empty"><svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path d="M9 3 7.2 5H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3H9Zm3 5.5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" fill="currentColor"/></svg></div>
+          </div>
+          <figcaption class="shot__caption">From the Cairo International Monodrama Festival</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>Skills</h2></div>
+      <div class="cols cols--2">
+        <ul class="bullets bullets--loose">
+          <li>Voice-over and recitation in Modern Standard Arabic and Egyptian Arabic</li>
+          <li>Social media content, screenplays and scripts</li>
+          <li>Presenting on camera and on mic</li>
+          <li>Founding and running a storytelling troupe, and training its members</li>
+        </ul>
+        <ul class="bullets bullets--loose">
+          <li>Full command of Arabic; good English, written and spoken</li>
+          <li>MS Office and the internet</li>
+          <li>Communication, teamwork and working under pressure</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="courses">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>Courses & Training</h2></div>
+      <ol class="rows rows--detail reveal">
+        <li class="row">
+          <span class="row__year">2015</span>
+          <span class="row__body"><span class="row__title">Radio presenting and production course</span><span class="row__place">Radio Egypt</span></span>
+        </li>
+        <li class="row">
+          <span class="row__year">2016</span>
+          <span class="row__body"><span class="row__title">Voice-over course, all types</span><span class="row__place">O2 Media — supervised by Hassan Soliman (Quran Radio)</span></span>
+        </li>
+        <li class="row">
+          <span class="row__year">2018</span>
+          <span class="row__body"><span class="row__title">Voice-over and radio acting in Modern Standard Arabic</span><span class="row__place">Rawa platform</span></span>
+        </li>
+        <li class="row">
+          <span class="row__year">2019</span>
+          <span class="row__body"><span class="row__title">Wanas creative writing workshop</span></span>
+        </li>
+        <li class="row">
+          <span class="row__year">2020</span>
+          <span class="row__body"><span class="row__title">“Storytelling breaks barriers” workshop</span><span class="row__place">Gesr Cultural Centre</span></span>
+        </li>
+        <li class="row">
+          <span class="row__year row__year--none">—</span>
+          <span class="row__body"><span class="row__title">Active citizenship training</span><span class="row__place">Artists Active and the British Egyptian Cultural Centre</span></span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="honors">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>Honours</h2></div>
+      <article class="card reveal">
+        <p class="card__lead">She has received certificates of appreciation from a number of cultural centres and official bodies:</p>
+        <ul class="bullets">
+          <li>In recognition of her work in spreading the art of storytelling</li>
+          <li>For her role in enriching folk arts and storytelling</li>
+          <li>For her contribution to training and supporting young talent</li>
+        </ul>
+        <p class="card__sub">As well as participation and appreciation certificates from art and cultural festivals and events across Egypt.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="vision">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>Artistic Vision</h2></div>
+      <article class="card reveal">
+        <ul class="bullets bullets--loose">
+          <li>Steady work to establish storytelling as an independent folk art</li>
+          <li>A belief in storytelling as an art in its own right, one everyone has the right to practise</li>
+          <li>Using storytelling as a tool for human expression and psychological healing</li>
+          <li>Enriching the cultural scene by supporting young talent and widening the audience for storytelling</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="education">
+    <div class="wrap">
+      <div class="section__head reveal"><span class="dia"></span><h2>Education</h2></div>
+      <div class="facts">
+        <div class="fact reveal"><span class="fact__label">Degree</span><span class="fact__value">BSc in Agricultural Sciences</span></div>
+        <div class="fact reveal"><span class="fact__label">Faculty</span><span class="fact__value">Agriculture — Ain Shams University</span></div>
+        <div class="fact reveal"><span class="fact__label">Graduated</span><span class="fact__value">May 2006</span></div>
+        <div class="fact reveal"><span class="fact__label">Grade</span><span class="fact__value">Good</span></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <h2>Contact</h2>
+    <p class="footer__note">Available for voice-over, content writing, presenting and storytelling performances.</p>
+    <div class="footer__links">
+      <a href="tel:+201012986769" dir="ltr">0101 298 6769</a>
+      <span class="footer__sep" aria-hidden="true"></span>
+      <a href="mailto:maiabdelsalamads5@gmail.com" dir="ltr">maiabdelsalamads5@gmail.com</a>
+    </div>
+    <p class="footer__addr">Heliopolis — Cairo</p>
+    <a class="btn btn--onGreen btn--sm" href="assets/Sanaa-AbdelSalam-Portfolio.pdf" download>Download CV (PDF)</a>
+  </div>
+  <div class="wrap footer__base">
+    <span>Sanaa AbdelSalam Abdullah — Portfolio</span>
+  </div>
+</footer>
+</div>
+<script src="script.js" defer></script>
+</body>
+</html>
